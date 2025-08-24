@@ -31,8 +31,7 @@
 
 li{
     display: flex;
-    row-gap: 10px;
-    column-gap: 5px;
+    gap: 5px;
 }
 
 .categoria{
