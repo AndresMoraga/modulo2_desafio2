@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main_container{
+    display: grid;
+    grid-template-areas:
+    "navbar navbar"
+    "asidebar grilla "
+    "footer footer";
+    grid-template-columns: 10% 90%;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.navbar{
+    grid-area: navbar;
+    background-color: rgb(31, 21, 79);
+    color: white;
+    padding: 1%;
+    text-align: center;
+}
+
+.asidebar{
+    grid-area: asidebar;
+    background-color: rgb(176, 176, 176);
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+li{
+    display: flex;
+    row-gap: 10px;
+    column-gap: 5px;
+}
+
+.categoria{
+    color: white;
+}
+
+.categorias{
+    color:rgb(31, 21, 79) ;
+}
+
+.num{
+    color: grey;
+}
+
+.grilla{
+    grid-area: grilla;
+    display: grid;
+    background-color: rgb(176, 176, 176);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: rgb(31, 21, 79);
+    padding: 1%;
+    color: white;
+    text-align: center;
+}
+
+.producto{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.nombre,
+.precio{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+.nombre{
+    text-align: center;
+    font-size: 20px;
+}
+
+.precio{
+    text-align: center;
+    font-size: 14px;
+}
+
+img{
+    width: 80%;
+}
+
+button{
+    width: 100%;
+}
+
